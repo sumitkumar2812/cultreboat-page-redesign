@@ -1,0 +1,402 @@
+/* 1. Global Box-Sizing & Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #ffffff;
+  background-color: #2a4862;
+}
+
+/* 2. Responsive Navbar (Default: Desktop & Tablet View) */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 36px;
+  border-bottom: 1px solid #e0e0e0;
+  position: relative;
+}
+
+.brand {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #1a1a1a;
+}
+
+/* Hide Hamburger button on larger screens */
+.menu-btn {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* 3. Mobile View Responsive Styling */
+@media (max-width: 767px) {
+  .navbar {
+    padding: 16px 20px;
+    justify-content: space-between;
+  }
+
+  .menu-btn {
+    display: block; /* Hamburger Button Visible Only on Mobile */
+    color: #ffffff;
+  }
+
+  .nav-links {
+    display: none; /* Hide default inline menu links */
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 20px;
+    border-bottom: 1px solid #e0e0e0;
+    gap: 16px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  }
+
+  .nav-links.show {
+    display: flex; /* Toggle display when hamburger is clicked */
+  }
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.form-section p {
+  text-wrap: wrap;
+  align-items: center;
+  font-size: 50px;
+}
+
+/* 4. Main Page Container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.section {
+  margin-bottom: 48px;
+}
+
+/* Typography Hierarchy */
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.behind-image{
+  display: block;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  margin: 16px auto;
+  border-radius:10px ;
+
+}
+
+p {
+  font-size: 1.2rem;
+  max-width: 65ch;
+  margin-bottom: 16px;
+}
+
+/* 5. Process & Brands Layout */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+ 
+}
+
+.card {
+  padding: 18px;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+
+}
+
+.brand-card {
+  padding: 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.our-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 50px;
+  font-weight: 600;
+  text-align: center;
+
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  margin-top: 24px;
+}
+
+.stat-item {
+  border-left: 3px solid #ffffff;
+  padding-left: 16px;
+}
+
+.stats dt {
+  font-family: Arial, sans-serif;
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+.stats dd {
+  margin-top: 4px;
+  font-size: 16px;
+  color: #ffffff;
+}
+/*Primary Call to action*/
+
+.cta-box {
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.cta-box h1 {
+  color: #ffffff;
+}
+
+.cta-box p {
+  color: #ffffff;
+}
+
+.project-btn {
+ display: inline-block;
+  padding: 12px 22px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  text-align: center;
+  width: 20%;
+}
+
+
+
+.project-btn:hover {
+  background-color: #333333;
+}
+/* 6. Action Buttons & WhatsApp Button */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-decoration: none;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  width: 20%;
+}
+
+.btn-whatsapp {
+  background-color: #1f8a4c;
+  margin-top: 8px;
+  margin-bottom: 24px;
+  width: 20%;
+}
+
+.whatsapp-container {
+  margin-bottom: 16px;
+}
+
+/* 7. Contact Form Styling */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 500px;
+  margin-top: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* Normal Casing for Inputs (Fixes uppercase letter bug) */
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  text-transform: none; /* Keeps input text normal */
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #1a1a1a;
+}
+
+/* Fixed Height to Prevent Cumulative Layout Shift (CLS) */
+.form-status {
+  min-height: 24px;
+  color: #1f8a4c;
+  font-weight: 600;
+}
+
+.address {
+  margin-top: 12px;
+  margin-bottom: 20px;
+}
+
+/* 8. Footer & Centered Social Icons */
+.footer {
+  border-top: 1px solid #e0e0e0;
+  padding: 32px 20px;
+  text-align: center;
+  margin-top: 48px;
+}
+ 
+.footer p {
+  margin: 0;
+  text-align: center;
+}
+
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.social-links a {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-size: 18px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-weight: bold;
+}
+@media (max-width:767px) {
+.project-btn {
+ display: inline-block;
+  padding: 12px 22px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  text-align: center;
+  width: 100%;
+}
+
+.btn-whatsapp {
+  background-color: #1f8a4c;
+  margin-top: 8px;
+  margin-bottom: 24px;
+  width: 100%;
+}
+}
+
+@media (max-width: 767px) {
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .navbar nav {
+    margin-left: auto;
+  }
+
+  .menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 0 auto;
+    width: auto;
+  }
+}
