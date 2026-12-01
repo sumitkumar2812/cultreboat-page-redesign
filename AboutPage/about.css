@@ -118,8 +118,8 @@ h3 {
 .behind-image{
   display: block;
   max-width: 100%;
-  width: auto;
-  height: auto;
+  width: 800;
+  height: 600;
   margin: 16px auto;
   border-radius:10px ;
 
