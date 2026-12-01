@@ -37,7 +37,7 @@ body {
 
 .nav-links a {
   text-decoration: none;
-  color: #ffffff;
+  color: #1a1a1a;
   font-weight: 500;
 }
 
@@ -58,6 +58,8 @@ body {
 @media (max-width: 767px) {
   .navbar {
     padding: 16px 20px;
+    display: flex;
+    flex-direction: row;
     justify-content: space-between;
   }
 
